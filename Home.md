@@ -1,1 +1,1 @@
-Welcome to the Python-Tutorial wiki!
+Welcome to the Python-boto3 wiki!
